@@ -1,1 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية - Wemro | Privacy Policy</title>
+  <meta name="description" content="سياسة الخصوصية لتطبيق Wemro لعرض الصور والفيديوهات المحلية - Privacy Policy for Wemro app." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f0f12;
+      --surface: #18181f;
+      --border: #2a2a35;
+      --text: #f4f4f6;
+      --muted: #a1a1b0;
+      --accent: #ff2d55;
+      --accent-soft: rgba(255, 45, 85, 0.12);
+      --radius: 16px;
+    }
 
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f6f8;
+        --surface: #ffffff;
+        --border: #e4e4ec;
+        --text: #16161c;
+        --muted: #5c5c6b;
+        --accent: #e02047;
+        --accent-soft: rgba(224, 32, 71, 0.08);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Tahoma", "Cairo", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand .meta {
+      margin-top: 6px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-inline-start: 8px;
+      direction: ltr;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 10px 0 0;
+      padding-inline-start: 22px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.86em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .link-pill:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    html[lang="ar"] [data-lang="ar"] {
+      display: block;
+    }
+
+    html[lang="en"] [data-lang="en"] {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div data-lang="ar">
+          <h1>سياسة الخصوصية — Wemro <span class="badge">com.wemro</span></h1>
+          <div class="meta">آخر تحديث: ديسمبر 2026</div>
+        </div>
+        <div data-lang="en">
+          <h1>Privacy Policy — Wemro <span class="badge">com.wemro</span></h1>
+          <div class="meta">Last updated: December 2026</div>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-ar" onclick="setLang('ar')">العربية</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- Arabic Content -->
+    <main data-lang="ar">
+      <section class="card">
+        <h2>مقدمة</h2>
+        <p>
+          توضّح هذه السياسة كيفية تعامل تطبيق <strong>Wemro</strong> مع بياناتك. التطبيق مصمم لعرض الصور والفيديوهات المخزنة على جهازك داخل التطبيق فقط.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>وسائطك على جهازك</h2>
+        <p>
+          بعد منحك إذن الوصول إلى الصور والفيديوهات، يقرأ التطبيق ملفات الوسائط من مكتبة الوسائط بالجهاز، أو من مجلد أو ملفات تختارها بنفسك، لعرضها في الفيد. جميع العمليات تتم محليًا على جهازك، ولا يتم رفع صورك أو فيديوهاتك أو مشاركتها مع أي خادم.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>الأذونات المستخدمة</h2>
+        <p>يستخدم التطبيق الأذونات التالية لتشغيل وظائفه الأساسية فقط:</p>
+        <ul>
+          <li><code>READ_MEDIA_IMAGES</code> و <code>READ_MEDIA_VIDEO</code> (أندرويد 13 فأعلى) لقراءة الصور والفيديوهات المحلية وعرضها.</li>
+          <li><code>READ_MEDIA_VISUAL_USER_SELECTED</code> (أندرويد 14 فأعلى) لدعم اختيار وسائط محددة فقط.</li>
+          <li><code>READ_EXTERNAL_STORAGE</code> (أندرويد 12 وأقدم) للوصول إلى مكتبة الوسائط المحلية.</li>
+          <li><code>INTERNET</code> لعرض الإعلانات عبر Google AdMob وفتح الروابط الخارجية عند طلبك.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>الإعدادات والحسابات</h2>
+        <p>
+          تُحفظ إعدادات العرض والترتيب واللغة والمظهر محليًا على جهازك. لا ينشئ التطبيق حسابات، ولا يجمع أسماءً أو عناوين بريد إلكتروني أو بيانات موقع.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>الإعلانات</h2>
+        <p>
+          يعرض التطبيق إعلانات عبر <strong>Google AdMob</strong>. قد تجمع Google والجهات المعلنة معلومات تقنية ومعرّفات إعلانية خاصة بجهازك لأغراض عرض الإعلانات وقياس الأداء، وفقًا لسياسة خصوصية Google. يمكنك التحكم في الإعلانات المخصصة من إعدادات جهازك.
+        </p>
+        <p>
+          للمزيد من المعلومات:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>المشاركة والحذف</h2>
+        <p>
+          لا تتم مشاركة أي ملف إلا عندما تطلب ذلك بنفسك من داخل التطبيق عبر تطبيقات جهازك. عمليات الحذف تتم عبر نظام الجهاز وبموافقتك. يمكنك سحب إذن الوسائط من إعدادات الجهاز في أي وقت، وإلغاء تثبيت التطبيق يزيل بياناته المحلية المخزنة على الجهاز.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>التحديثات على هذه السياسة</h2>
+        <p>
+          قد يتم تحديث سياسة الخصوصية من وقت لآخر. سيتم نشر أي تعديل في هذه الصفحة مع تحديث تاريخ «آخر تحديث» أعلى الصفحة.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>التواصل</h2>
+        <p>
+          إذا كان لديك أي استفسار حول هذه السياسة، يمكنك التواصل معنا عبر الروابط التالية (الموجودة أيضًا في قسم «تابعني على» داخل إعدادات التطبيق):
+        </p>
+        <div class="links">
+          <a class="link-pill" href="https://whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y" target="_blank" rel="noopener noreferrer">واتساب</a>
+          <a class="link-pill" href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">تيليجرام</a>
+          <a class="link-pill" href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">الموقع / Linktree</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- English Content -->
+    <main data-lang="en">
+      <section class="card">
+        <h2>Introduction</h2>
+        <p>
+          This policy explains how the <strong>Wemro</strong> app handles your data. The app is designed to show the photos and videos stored on your device inside the app only.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Your media on your device</h2>
+        <p>
+          After you grant access to photos and videos, the app reads media files from your device media library, or from a folder or files you pick yourself, to show them in the feed. Everything happens locally on your device; your photos and videos are never uploaded or shared with any server.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Permissions used</h2>
+        <p>The app requests only the permissions required for its core functionality:</p>
+        <ul>
+          <li><code>READ_MEDIA_IMAGES</code> and <code>READ_MEDIA_VIDEO</code> (Android 13+) to read and display local photos and videos.</li>
+          <li><code>READ_MEDIA_VISUAL_USER_SELECTED</code> (Android 14+) to support partial media selection.</li>
+          <li><code>READ_EXTERNAL_STORAGE</code> (Android 12 and below) to access the local media library.</li>
+          <li><code>INTERNET</code> to display ads via Google AdMob and open external links when you choose to.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Settings and accounts</h2>
+        <p>
+          Display, sorting, language, and theme settings are stored locally on your device. The app has no accounts and does not collect names, email addresses, or location data.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Advertising</h2>
+        <p>
+          The app shows ads via <strong>Google AdMob</strong>. Google and its partners may collect technical information and advertising identifiers about your device to serve ads and measure performance, per the Google Privacy Policy. You can control personalized ads from your device settings.
+        </p>
+        <p>
+          Learn more:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Sharing and deletion</h2>
+        <p>
+          No file is shared unless you ask for it yourself from inside the app via your device apps. Deletion uses the system on your device and happens with your consent. You can revoke media permission anytime in device settings, and uninstalling the app removes its local data.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Changes to this policy</h2>
+        <p>
+          We may update this privacy policy from time to time. Any changes will be posted on this page with an updated “Last updated” date at the top.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Contact</h2>
+        <p>
+          If you have any question about this policy, you can reach out through the links below (also available in the Follow me section in Settings):
+        </p>
+        <div class="links">
+          <a class="link-pill" href="https://whatsapp.com/channel/0029VaPpfcfInlqRDafgPD2Y" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="link-pill" href="https://t.me/mohamedabdelfattah4" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="link-pill" href="https://linktr.ee/mohamedabdelfattah" target="_blank" rel="noopener noreferrer">Website / Linktree</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div data-lang="ar">© 2026 Wemro — جميع الحقوق محفوظة</div>
+      <div data-lang="en">© 2026 Wemro — All rights reserved</div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
